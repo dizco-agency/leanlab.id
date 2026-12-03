@@ -28,6 +28,10 @@
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:16px;font-weight:700;border-radius:999px;padding:14px 24px;background:var(--orange);color:#fff;transition:.15s;margin-top:6px;align-self:flex-start}
   .btn:hover{background:#d95a12}
   .btn:focus-visible{outline:3px solid rgba(242,107,29,.35);outline-offset:2px}
+  .actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:6px}
+  .actions .btn{margin-top:0}
+  .btn.ghost{background:#fff;color:var(--orange);box-shadow:inset 0 0 0 1.5px #F7C3A3}
+  .btn.ghost:hover{background:#FFF3EB}
   footer{padding:18px 40px;font-size:12px;color:var(--gray);text-align:center}
   @media(max-width:600px){
     header{padding:16px 20px}
@@ -35,6 +39,7 @@
     .card{padding:28px 22px}
     .name{font-size:22px}
     .btn{width:100%}
+    .actions .btn.ghost{width:auto;flex:1}
   }
 </style>
 </head>
@@ -73,9 +78,11 @@
         <p>Minggu 3 (meeting 24 Nov) dan Minggu 2 (meeting 17 Nov): penjualan gabungan, Shopee, TikTok Shop, iklan Meta, creative dan affiliate.</p>
         <p>Awal November (data 1–9 Nov): Triple Mix jadi motor, tes harga, dan rencana collab kreator.</p>
       </div>
-      <a class="btn" href="weekly-23nov-2026.html">Minggu 3 →</a>
-      <a class="btn" href="weekly-16nov-2026.html" style="margin-top:8px">Minggu 2 →</a>
-      <a class="btn" href="weekly-10nov-2026.html" style="margin-top:8px">Awal November →</a>
+      <div class="actions">
+        <a class="btn" href="weekly-23nov-2026.html">Minggu 3 →</a>
+        <a class="btn ghost" href="weekly-16nov-2026.html">Minggu 2</a>
+        <a class="btn ghost" href="weekly-10nov-2026.html">Awal November</a>
+      </div>
     </section>
     <section class="card">
       <div class="top">
